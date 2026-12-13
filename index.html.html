@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Henry Murungi | Information Systems Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F6F4; --surface:#FFFFFF; --ink:#10231C; --muted:#4D625A; --line:#CBD8D2;
+  --brand:#0F5A42; --accent:#F2A900; --on-brand:#FFFFFF;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  --head:"Bricolage Grotesque","Segoe UI",Arial,sans-serif; --body:"DM Sans","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0C1814; --surface:#13251F; --ink:#E8F1ED; --muted:#9DB5AB; --line:#264238; --brand:#3FBF92; --accent:#F2B93B; --on-brand:#08140F;}}
+:root[data-theme="dark"]{
+  --bg:#0C1814; --surface:#13251F; --ink:#E8F1ED; --muted:#9DB5AB; --line:#264238; --brand:#3FBF92; --accent:#F2B93B; --on-brand:#08140F;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box; background-color: #0f172a;}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:var(--brand)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
+.mark{font:800 1.1rem var(--head);color:var(--ink);text-decoration:none}
+nav a{margin-left:1.1rem;color:var(--muted);text-decoration:none;font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{padding:3.5rem 0 3rem;border-bottom:1px solid var(--line)}
+.hero h1{font:800 clamp(3rem,13vw,6.25rem)/.95 var(--head);letter-spacing:-.03em;margin:0 0 1.5rem;
+  border-left:.6rem solid var(--accent);padding-left:1rem}
+.hero p{max-width:34rem;margin:0 0 1.75rem;color:var(--muted);font-size:1.2rem}
+.hero p strong{color:var(--ink);font-weight:500}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.25rem;border-radius:.5rem;font-weight:500;text-decoration:none;
+  background:var(--brand);color:var(--on-brand);border:2px solid var(--brand)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+section{padding:2.75rem 0;border-bottom:1px solid var(--line)}
+h2{font:800 1.75rem/1.2 var(--head);margin:0 0 1.25rem;letter-spacing:-.01em}
+.skills{display:grid;gap:.75rem;padding:0;margin:0;list-style:none}
+.skills li{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:.6rem}
+.skills span{color:var(--muted)}
+.empty{background:var(--surface);border:2px dashed var(--line);border-radius:.8rem;padding:1.5rem}
+.empty h3{font:800 1.2rem var(--head);margin:0 0 .5rem}
+.empty ul{margin:.75rem 0 0;padding-left:1.2rem;color:var(--muted)}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 1.25rem;margin:0}
+dt{color:var(--muted)}dd{margin:0;font-weight:500}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.me {width: 16.5rem; height: 16.5rem; border-radius: 50%; object-fit: cover; border: #F2A900 solid 6px; margin-top: 20px;}
+#m {display: flex; flex-direction: row; justify-content: right; text-decoration: none; font-weight: 500; color: #f0e2e2;}
+</style>
+</head>
+<body>
+  
+<div class="wrap">
+  <img class="me" src="profile2 (1).jpg" alt="my photo">
+  <header class="top" id="hero">
+    <a class="mark" href="#top">Henry Murungi</a>
+    <nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>Henry<br>Murungi</h1>
+      <p><strong>Information Systems student at Muni University, Arua, Uganda.</strong> I’m learning to build systems that solve real problems for people and businesses, and I document each step here.</p>
+      <div class="btns"><a class="btn" href="#projects">See my work</a><a class="btn alt" href="#contact">Get in touch</a></div>
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I’m in Year 1 of my Information Systems degree. I’m interested in how technology helps organisations run better, from databases to web apps. This portfolio grows with me: every project, certificate and skill I add shows how far I’ve come.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills I’m building</h2>
+      <ul class="skills">
+        <li>SQL and databases (PostgreSQL & MySQL) <span>Learning</span></li>
+        <li>JavaScript <span>Learning</span></li>
+        <li>Git And GtHub <span>Done</span></li>
+        <li>Python basics <span>Next</span></li>        
+        <li>HTML and CSS <span>Done</span></li>
+        <li>MS Access <span>Done</span></li>
+        <li>Excel and Google Sheets <span>Done</span></li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="empty">
+        <h3>My first project is on its way</h3>
+        <p>I’ll post it here with the problem it solves, the tools I used and screenshots. Planned next:</p>
+        <ul>
+          <li>Personal budget tracker in Excel</li>
+          <li>Class timetable web page</li>
+          <li>Small database for a local shop</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <dl>
+        <dt>Email</dt><dd><a href="mailto: mrhhenry67@gmail.com">mrhhenry67@gmail.com</a></dd>
+        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mr-h-henry-90642544b">mr-h-henry-90642544b</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/mrhhenry-crypto">mrhhenry-crypto</a></dd>
+        <dt>CALL</dt><dd><a href="tel: +256792600507">📞</a></dd>
+        <dt>WHATSAPP</dt><dd><a href="https://wa.me/256792600507">💬</a></dd>
+        <dt>Location</dt><dd>Arua City, Uganda</dd>
+      </dl>
+    </section>
+  </main>
+  <a href="#hero" id="m">BACK TO THE TOP</a>
+  <footer>© 2026 Henry Murungi. Muni University, Information Systems.</footer>
+</div>
+</body>
+</html>
